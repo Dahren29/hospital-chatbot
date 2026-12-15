@@ -1,0 +1,169 @@
+{
+  "hospital": {
+    "name": "Al Noor General Hospital",
+    "address": "Fictional Street, Dubai",
+    "phone": "04-000-0000",
+    "general_hours": "Mon-Sat 08:00-20:00, Sun 09:00-14:00",
+    "emergency_hours": "24/7",
+    "visiting_hours": "16:00-19:00",
+    "parking": "Free for 2 hours, Basement P1 and P2"
+  },
+  "departments": [
+    {
+      "id": "emergency",
+      "name": "Emergency",
+      "location": "Block A, Ground Floor",
+      "hours": "24/7",
+      "services": ["Emergency care"],
+      "appointment_required": false
+    },
+    {
+      "id": "radiology",
+      "name": "Radiology",
+      "location": "Block A, Floor 1",
+      "hours": "Mon-Sat 08:00-18:00",
+      "services": ["X-ray", "CT scan", "MRI", "Ultrasound"],
+      "appointment_required": true
+    },
+    {
+      "id": "cardiology",
+      "name": "Cardiology",
+      "location": "Block B, Floor 1",
+      "hours": "Mon-Fri 09:00-17:00",
+      "services": ["Consultation", "ECG", "Echocardiogram"],
+      "appointment_required": true
+    },
+    {
+      "id": "pediatrics",
+      "name": "Pediatrics",
+      "location": "Block B, Floor 2",
+      "hours": "Mon-Sat 09:00-18:00",
+      "services": ["Child consultation", "Vaccination"],
+      "appointment_required": true
+    },
+    {
+      "id": "laboratory",
+      "name": "Laboratory",
+      "location": "Block A, Ground Floor",
+      "hours": "Mon-Sat 07:00-19:00",
+      "services": ["Blood test", "Urine test"],
+      "appointment_required": false
+    },
+    {
+      "id": "orthopedics",
+      "name": "Orthopedics",
+      "location": "Block C, Floor 1",
+      "hours": "Mon-Fri 09:00-17:00",
+      "services": ["Consultation", "Fracture care"],
+      "appointment_required": true
+    },
+    {
+      "id": "dermatology",
+      "name": "Dermatology",
+      "location": "Block C, Floor 2",
+      "hours": "Mon-Fri 10:00-18:00",
+      "services": ["Consultation", "Skin check"],
+      "appointment_required": true
+    },
+    {
+      "id": "pharmacy",
+      "name": "Pharmacy",
+      "location": "Block A, Ground Floor",
+      "hours": "Mon-Sat 08:00-21:00",
+      "services": ["Prescription pickup"],
+      "appointment_required": false
+    },
+    {
+      "id": "reception",
+      "name": "Reception",
+      "location": "Block A, Ground Floor",
+      "hours": "Mon-Sat 08:00-20:00",
+      "services": ["Registration", "General enquiries"],
+      "appointment_required": false
+    }
+  ],
+  "diagnostic_services": [
+    {
+      "name": "Blood test",
+      "department": "laboratory",
+      "duration_min": 15,
+      "preparation": "Some blood tests need fasting. Please confirm with the laboratory when you arrive.",
+      "appointment_required": false
+    },
+    {
+      "name": "Urine test",
+      "department": "laboratory",
+      "duration_min": 10,
+      "preparation": "No special preparation. Sample containers are provided at the laboratory.",
+      "appointment_required": false
+    },
+    {
+      "name": "X-ray",
+      "department": "radiology",
+      "duration_min": 20,
+      "preparation": "Remove metal items such as jewelry before the scan.",
+      "appointment_required": true
+    },
+    {
+      "name": "CT scan",
+      "department": "radiology",
+      "duration_min": 30,
+      "preparation": "Arrive 15 minutes early. Remove metal items before the scan.",
+      "appointment_required": true
+    },
+    {
+      "name": "MRI",
+      "department": "radiology",
+      "duration_min": 45,
+      "preparation": "Arrive 15 minutes early. Remove all metal items before the scan.",
+      "appointment_required": true
+    },
+    {
+      "name": "Ultrasound",
+      "department": "radiology",
+      "duration_min": 30,
+      "preparation": "Wear comfortable clothing. The radiology team will confirm any other instructions.",
+      "appointment_required": true
+    },
+    {
+      "name": "ECG",
+      "department": "cardiology",
+      "duration_min": 20,
+      "preparation": "Wear loose, comfortable clothing.",
+      "appointment_required": true
+    },
+    {
+      "name": "Echocardiogram",
+      "department": "cardiology",
+      "duration_min": 40,
+      "preparation": "Wear loose, comfortable clothing.",
+      "appointment_required": true
+    }
+  ],
+  "appointment_slots": {
+    "radiology": {
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+      "times": ["09:00", "10:00", "11:00", "14:00", "15:00", "16:00"]
+    },
+    "cardiology": {
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "times": ["09:00", "10:00", "11:00", "14:00", "15:00"]
+    },
+    "pediatrics": {
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+      "times": ["09:00", "10:00", "11:00", "14:00", "15:00", "16:00"]
+    },
+    "orthopedics": {
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "times": ["09:00", "10:00", "11:00", "14:00", "15:00"]
+    },
+    "dermatology": {
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "times": ["10:00", "11:00", "14:00", "15:00", "16:00"]
+    }
+  },
+  "booking_rules": {
+    "slot_minutes": 60,
+    "required_details": ["full_name", "phone"]
+  }
+}
