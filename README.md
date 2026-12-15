@@ -3,6 +3,7 @@
 An AI-powered chatbot for non-clinical hospital questions: opening hours, department navigation, diagnostic services and appointment booking. It never gives clinical advice and it escalates emergencies straight away.
 
 Built for the Shealth AI Hackathon (Problem 2: AI-Powered Hospital Chatbot).
+[Watch Hospital Chatbot Demo on YouTube]()
 
 ## How to run (Docker Compose)
 
